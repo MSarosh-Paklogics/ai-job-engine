@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Find remote USA jobs from top companies. Search by keywords and get instant results from multiple job boards.">
+    <title>Remote USA Job Search - Find Your Dream Remote Job</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Remote Job Finder</h1>
+            <nav class="main-nav">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <h2 class="hero-title">Discover Your Next Remote Opportunity</h2>
+                <p class="hero-subtitle">Search thousands of remote USA jobs from top companies in one place</p>
+            </section>
+
+            <!-- Search Container -->
+            <div class="search-container">
+                <form id="searchForm" class="search-form">
+                    <input type="text" id="searchInput" class="search-input"
+                        placeholder="Enter keywords (e.g., python, react, data science)..." autocomplete="off">
+                    <select id="time-filter" class="time-filter">
+                        <option value="">All Time</option>
+                        <option value="24">Last 24 hours</option>
+                        <option value="168">Last 7 days</option>
+                        <option value="720">Last 30 days</option>
+                    </select>
+                    <select id="country-filter" class="country-filter">
+                        <option value="all" selected>🌏 All Countries</option>
+                        <option value="usa">🇺🇸 USA</option>
+                        <option value="uk">🇬🇧 United Kingdom</option>
+                        <option value="canada">🇨🇦 Canada</option>
+                        <option value="australia">🇦🇺 Australia</option>
+                        <option value="germany">🇩🇪 Germany</option>
+                        <option value="france">🇫🇷 France</option>
+                        <option value="ireland">🇮🇪 Ireland</option>
+                        <option value="netherlands">🇳🇱 Netherlands</option>
+                        <option value="worldwide">🌐 Worldwide/Remote</option>
+                    </select>
+                    <button type="submit" id="searchBtn" class="search-btn">
+                        Search Jobs
+                    </button>
+                </form>
+            </div>
+
+            <!-- Keyword Suggestions -->
+            <div class="keyword-suggestions">
+                <button class="keyword-btn" data-keyword="AI">🤖 AI</button>
+                <button class="keyword-btn" data-keyword="React">⚛️ React</button>
+                <button class="keyword-btn" data-keyword="DevOps">🔧 DevOps</button>
+                <button class="keyword-btn" data-keyword="Python">🐍 Python</button>
+                <button class="keyword-btn" data-keyword="Data Science">📊 Data Science</button>
+                <button class="keyword-btn" data-keyword="Machine Learning">🧠 Machine Learning</button>
+                <button class="keyword-btn" data-keyword="Full Stack">💻 Full Stack</button>
+                <button class="keyword-btn" data-keyword="Backend">⚙️ Backend</button>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loading" class="loading-indicator">
+                <div class="spinner"></div>
+                <p>Searching for the best remote jobs...</p>
+            </div>
+
+            <!-- Results Section -->
+            <section id="resultsSection" class="results-section">
+                <div class="results-header">
+                    <div class="summary">
+                        Found <strong id="totalJobs">0</strong> total jobs,
+                        <strong id="uniqueJobs">0</strong> unique positions.
+                    </div>
+                    <button id="downloadBtn" class="download-btn">Download CSV</button>
+                </div>
+
+                <div id="jobsGrid" class="jobs-grid"></div>
+
+                <div id="emptyState" class="empty-state">
+                    <h2>No jobs found</h2>
+                    <p>Try refining your search keywords or adjusting the time filter.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Remote Job Finder. All Rights Reserved. Made with ❤️ for remote workers.</p>
+        </div>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
